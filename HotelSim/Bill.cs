@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace HotelSim
+﻿namespace HotelSim
 {
     // Счёт, который будет выписываться при выезде
     public class Bill
